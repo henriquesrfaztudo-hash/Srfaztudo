@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Public+Sans:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --navy:#C1272D;
+  --navy-2:#9E1F25;
+  --navy-3:#7F181D;
+  --orange:#C1272D;
+  --amber:#C1272D;
+  --paper:#F5F5F5;
+  --surface:#FFFFFF;
+  --ink:#232326;
+  --muted:#5A5A60;
+  --line:#E5E5E5;
+  --safe-area-inset-top: env(safe-area-inset-top, 0px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Public Sans",system-ui,-apple-system,Segoe UI,sans-serif}
+h1,h2,h3,.font-display{font-family:"Archivo",system-ui,sans-serif;letter-spacing:-0.025em}
+::selection{background:var(--orange);color:#fff}
+a{color:inherit}
+.pattern-dots{background-image:radial-gradient(rgba(255,255,255,.18) 1px, transparent 1px);background-size:18px 18px}
+.pattern-lines{background-image:repeating-linear-gradient(115deg, rgba(255,255,255,.08) 0 2px, transparent 2px 18px)}
+.blueprint{background-image:linear-gradient(rgba(255,255,255,.07) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.07) 1px, transparent 1px);background-size:32px 32px}
+.grain{background-image:radial-gradient(rgba(35,35,38,.08) 1px, transparent 1px);background-size:14px 14px}
+input,select,textarea{font:inherit}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--orange);outline-offset:2px}
+details summary::-webkit-details-marker{display:none}
